@@ -1,0 +1,14 @@
+# ShieldAI — YOLOv8 Pose Dataset Config
+path: ./shoplifting_dataset
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 4
+names:
+  0: concealment
+  1: rapid_sweep
+  2: bag_stuffing
+  3: label_removal
+
+kpt_shape: [17, 3]
